@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "expence-app",
-    "slug": "snack-f7f08ea6-af93-42bf-9be6-e507f3f5b1ef",
+    "slug": "AVK_1",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -10,6 +10,7 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.avk001.expenceapp",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
@@ -19,6 +20,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "sdkVersion": "58.0.0",
+    "platforms": [
+      "ios",
+      "android"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "cf79fb54-0841-478e-ac6d-1b54f0eed092"
+      }
     }
   }
 }
